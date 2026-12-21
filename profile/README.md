@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/Token-Furnace/.github/main/art/boiler-operator.jpg" width="104" alt="The tuxedo cat boiler operator in a flame cap">
+
 # Meow AI Token Furnace Research Corp.
 
 **[Boiler room](https://www.aitokenfurnace.com/) · [Meet the crew](https://www.aitokenfurnace.com/crew/) · [Lab notes](https://www.aitokenfurnace.com/research/) · [Incident register](https://www.aitokenfurnace.com/operations/incident-register/)**
